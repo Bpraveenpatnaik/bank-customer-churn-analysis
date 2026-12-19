@@ -49,7 +49,7 @@ The final XGBoost model was evaluated on an independent test dataset using a cla
 
 The detailed business report is available here:
 
-`reports/Bank_Customer_Churn_Business_Report.pdf`
+[View Business Report (PDF)](Bank%20Churn%20Analaysis%20-%20Business%20Report.pdf)
 
 ## Project Status
 
